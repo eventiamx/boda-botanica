@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nuestra Boda · Eduardo & Angélica</title>
+<meta name="theme-color" content="#3D5245">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Serif+Display&family=Jost:wght@300;400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="locked">
+
+<div class="cover" id="cover">
+  <div class="cover-in">
+    <div class="cover-bg" style="background-image:url('img/hero.jpg')"></div>
+    <div class="cover-overlay">
+      <div class="monogram-ring">
+        <svg viewBox="0 0 160 160" class="wreath">
+          <circle cx="80" cy="80" r="68" fill="none" stroke="#C5A059" stroke-width="1.5"/>
+          <circle cx="80" cy="80" r="63" fill="none" stroke="#C5A059" stroke-width="0.6" stroke-dasharray="3 3"/>
+        </svg>
+        <span class="mono-letters">E<em>&amp;</em>A</span>
+      </div>
+      <p class="cover-sub">NUESTRA BODA</p>
+      <h2 class="cover-names">Eduardo y Angélica</h2>
+      <button class="btn-gold pulse" id="open" type="button">Abrir invitación</button>
+      <p class="cover-hint">♪ Toca para ingresar con música</p>
+    </div>
+  </div>
+</div>
+
+<button class="mbtn on" id="mbtn" type="button" aria-label="Música">
+  <svg class="onn" viewBox="0 0 24 24"><path d="M9 3v11.3A3.5 3.5 0 1 0 11 17.5V7.4l8-1.6v7.5a3.5 3.5 0 1 0 2 3.2V3.9z"/></svg>
+  <svg class="off" viewBox="0 0 24 24"><path d="M9 3v11.3A3.5 3.5 0 1 0 11 17.5V7.4l8-1.6v7.5a3.5 3.5 0 1 0 2 3.2V3.9z" opacity=".5"/><path d="M3 3l18 18" stroke="#fff" stroke-width="2"/></svg>
+</button>
+
+<main class="page">
+  <section class="hero" style="background-image:url('img/hero.jpg')">
+    <div class="hero-grad">
+      <h1 class="names">Eduardo y Angélica</h1>
+      <p class="subtitle">Nuestra Boda</p>
+      <a href="#bienvenida" class="scroll-down" aria-label="Bajar">↓</a>
+    </div>
+  </section>
+
+  <section class="sec white-sec" id="bienvenida">
+    <div class="mini-player rv">
+      <button class="heart" id="like" type="button">♡</button>
+      <button class="sk" id="prev" type="button">⏮</button>
+      <button class="pp paused" id="pp" type="button">
+        <span class="ic-play">▶</span><span class="ic-pause">❚❚</span>
+      </button>
+      <button class="sk" id="next" type="button">⏭</button>
+      <div class="bar-wrap"><div class="bar" id="bar"><i id="prog"></i></div></div>
+      <span class="time" id="tcur">0:00</span>
+    </div>
+
+    <h2 class="script-title rv">¡Estás invitado!</h2>
+    <p class="lead-text rv">Queremos que seas parte de este momento tan especial</p>
+
+    <div class="date-ribbon rv">
+      <span>SÁBADO</span>
+      <strong>23</strong>
+      <span>NOVIEMBRE</span>
+    </div>
+
+    <div class="botanic-crest rv">
+      <svg viewBox="0 0 220 200">
+        <circle cx="110" cy="100" r="74" fill="none" stroke="#C5A059" stroke-width="2"/>
+        <path d="M45 135 C25 115, 25 80, 48 60 C55 85, 55 110, 45 135 Z" fill="#465D4E"/>
+        <path d="M38 115 C15 105, 10 85, 25 70 C35 85, 40 100, 38 115 Z" fill="#7C9484"/>
+        <path d="M175 65 C195 85, 195 120, 172 140 C165 115, 165 90, 175 65 Z" fill="#465D4E"/>
+        <path d="M182 85 C205 95, 210 115, 195 130 C185 115, 180 100, 182 85 Z" fill="#7C9484"/>
+      </svg>
+      <div class="crest-letters"><span class="l1">E</span><span class="l2">A</span></div>
+    </div>
+  </section>
+
+  <section class="sec gallery-band rv">
+    <div class="green-strip"></div>
+    <div class="photo-grid">
+      <div class="p-tall"><img src="img/foto1.jpg" alt="Pareja"></div>
+      <div class="p-stack">
+        <img src="img/foto2.jpg" alt="Detalle">
+        <img src="img/foto3.jpg" alt="Atardecer">
+      </div>
+    </div>
+  </section>
+
+  <section class="sec white-sec places">
+    <div class="place-card rv">
+      <div class="icon-gold">⛪</div>
+      <h3 class="script-title">Ceremonia</h3>
+      <p class="place-name">Parroquia de San Agustín</p>
+      <p class="place-addr">C. José María Morelos 212<br>Guadalajara Centro</p>
+      <p class="place-hour">17:00 HRS</p>
+      <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn-gold sm">UBICACIÓN</a>
+    </div>
+
+    <div class="divider-leaf">✦</div>
+
+    <div class="place-card rv">
+      <div class="icon-gold">🥂</div>
+      <h3 class="script-title">Recepción</h3>
+      <p class="place-name">Casa Pedro Loza</p>
+      <p class="place-addr">C. Pedro Loza 360<br>Guadalajara Centro</p>
+      <p class="place-hour">19:00 HRS</p>
+      <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn-gold sm">UBICACIÓN</a>
+    </div>
+  </section>
+
+  <section class="sec green-sec countdown-sec">
+    <h3 class="script-title light rv">Faltan</h3>
+    <div class="cd-circles rv" id="cd">
+      <div class="cd-item"><span id="cd-d">00</span><small>DÍAS</small></div>
+      <span class="colon">:</span>
+      <div class="cd-item"><span id="cd-h">00</span><small>HORAS</small></div>
+      <span class="colon">:</span>
+      <div class="cd-item"><span id="cd-m">00</span><small>MINUTOS</small></div>
+      <span class="colon">:</span>
+      <div class="cd-item"><span id="cd-s">00</span><small>SEGUNDOS</small></div>
+    </div>
+  </section>
+
+  <section class="sec green-sec timeline-sec">
+    <h3 class="script-title light rv">Itinerario</h3>
+    <div class="timeline rv">
+      <div class="t-row left"><div class="t-txt"><b>Misa</b><span>17:00 HRS</span></div><div class="t-dot">⛪</div></div>
+      <div class="t-row right"><div class="t-dot">🥂</div><div class="t-txt"><b>Celebración</b><span>18:30 HRS</span></div></div>
+      <div class="t-row left"><div class="t-txt"><b>Banquete</b><span>19:00 HRS</span></div><div class="t-dot">🍽️</div></div>
+      <div class="t-row right"><div class="t-dot">💃</div><div class="t-txt"><b>Vals</b><span>20:00 HRS</span></div></div>
+      <div class="t-row left"><div class="t-txt"><b>Baile</b><span>20:30 HRS</span></div><div class="t-dot">🎶</div></div>
+      <div class="t-row right"><div class="t-dot">🎂</div><div class="t-txt"><b>Pastel</b><span>23:30 HRS</span></div></div>
+      <div class="t-row left"><div class="t-txt"><b>Nos despedimos</b><span>01:00 HRS</span></div><div class="t-dot">🚗</div></div>
+    </div>
+  </section>
+
+  <section class="sec white-sec extras">
+    <div class="rv">
+      <h3 class="script-title">Vestimenta formal</h3>
+      <p class="small-note">Se reserva el color blanco para la novia.<br>Sugerencia de colores:</p>
+      <div class="swatches">
+        <i style="background:#2F4236"></i>
+        <i style="background:#6E8576"></i>
+        <i style="background:#C5A059"></i>
+        <i style="background:#E6D9C6"></i>
+      </div>
+    </div>
+
+    <div class="rv" style="margin-top:36px">
+      <h3 class="script-title">Obsequios</h3>
+      <p class="small-note">Tu presencia es nuestro mejor regalo, pero si deseas ayudarnos a comenzar esta nueva etapa puedes hacerlo de la siguiente manera:</p>
+      <div class="gifts-grid">
+        <div class="g-box"><span>✉️</span><b>EFECTIVO / TRANSFERENCIA</b></div>
+        <div class="g-box"><span>🛏️</span><b>ROPA DE CAMA</b></div>
+        <div class="g-box"><span>☕</span><b>ELECTRODOMÉSTICOS</b></div>
+      </div>
+    </div>
+
+    <div class="rv" style="margin-top:36px">
+      <h3 class="script-title">Relájate y disfruta</h3>
+      <p class="small-note">Amamos a los niños, pero este evento será <strong>solo para adultos</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec white-sec rsvp-sec">
+    <h3 class="script-title rv">Confirma tu asistencia</h3>
+    <p class="small-note rv">Es importante para nosotros reservar tu lugar en el evento</p>
+    <div class="wa-stack rv">
+      <a href="https://wa.me/520000000000?text=Hola%20Eduardo,%20confirmo%20mi%20asistencia%20a%20su%20boda" target="_blank" rel="noopener" class="btn-gold">💬 EDUARDO</a>
+      <a href="https://wa.me/520000000000?text=Hola%20Ang%C3%A9lica,%20confirmo%20mi%20asistencia%20a%20su%20boda" target="_blank" rel="noopener" class="btn-gold">💬 ANGÉLICA</a>
+    </div>
+  </section>
+
+  <footer class="footer-green">
+    <p class="script-title light">Gracias</p>
+    <span>¡por acompañarnos!</span>
+  </footer>
+</main>
+
+<div id="ytwrap" aria-hidden="true" style="position:fixed;left:-9999px;top:0;width:220px;height:220px"><div id="yt"></div></div>
+<script src="js/main.js"></script>
+</body>
+</html>
